@@ -1,0 +1,407 @@
+{
+  "common": {
+    "appName": "מערכת ניהול מלאי אוניברסלית",
+    "login": "התחברות",
+    "logout": "התנתקות",
+    "invite": "הזמנה",
+    "loading": "טוען...",
+    "refresh": "רענון",
+    "noData": "אין נתונים.",
+    "region": "אזור",
+    "unassigned": "ללא שיוך",
+    "cancel": "בטל",
+    "save": "שמור",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "create": "צור",
+    "view": "צפה",
+    "actions": "פעולות",
+    "adminOnly": "למנהלים בלבד",
+    "accessDeniedAdminManager": "אין גישה — רק אדמין או מנהל.",
+    "accessDeniedLogin": "נדרשת התחברות.",
+    "confirmDelete": "למחוק את הפריט?"
+  },
+  "roles": {
+    "admin": "אדמין",
+    "manager": "מנהל",
+    "worker": "עובד"
+  },
+  "nav": {
+    "dashboard": "דשבורד",
+    "inventory": "מלאי",
+    "orders": "הזמנות",
+    "sku": "סוגי SKU",
+    "files": "קבצים",
+    "stores": "חנויות",
+    "notifications": "התראות",
+    "users": "משתמשים",
+    "settings": "הגדרות",
+    "about": "אודות"
+  },
+  "auth": {
+    "loginTitle": "התחברות",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "loginFailed": "ההתחברות נכשלה",
+    "button": "התחברות",
+    "registerTitle": "הרשמה",
+    "name": "שם",
+    "registerButton": "הרשמה",
+    "registerSuccess": "נרשמת בהצלחה",
+    "registerError": "שגיאה"
+  },
+  "inventory": {
+    "title": "מלאי במחסן",
+    "skuName": "SKU",
+    "category": "קטגוריה",
+    "cartonsLabel": "קרטונים",
+    "unitsPerCarton": "יחידות לקרטון",
+    "totalUnitsLabel": "סה\"כ יחידות",
+    "actions": "פעולות",
+    "loading": "טוען נתוני מלאי...",
+    "auth": "אנא התחבר כאדמין או מנהל להצגת המלאי.",
+    "loadFailed": "נכשלה טעינת המלאי",
+    "empty": "אין נתוני מלאי",
+    "categoryFallback": "ללא קטגוריה",
+    "cartons": "קרטונים: {{cartons}} • יחידות/קרטון: {{units}}",
+    "updated": "עודכן: {{value}}",
+    "totalUnits": "סה\"כ יחידות: {{value}}",
+    "request": "בקשת חידוש",
+    "requestQtyPlaceholder": "כמות נדרשת",
+    "requestDatePlaceholder": "תאריך יעד",
+    "requestCancel": "בטל",
+    "requestSend": "שליחה",
+    "requestMissingQty": "נא למלא כמות",
+    "requestSuccess": "הבקשה נשלחה להזמנות",
+    "requestUnauthorized": "אין לך הרשאה לבקשה זו",
+    "requestFailed": "שגיאה בשליחת הבקשה"
+  },
+  "orders": {
+    "title": "הזמנות",
+    "loadFailed": "נכשלה טעינת הזמנות",
+    "noPermissionView": "אין לך הרשאה לצפות בהזמנות",
+    "noPermissionUpdate": "אין לך הרשאה לעדכן הזמנות",
+    "empty": "אין הזמנות",
+    "orderLabel": "הזמנה #{{id}}",
+    "due": "יעד: {{date}}",
+    "noDue": "ללא",
+    "status": {
+      "pending": "בטיפול",
+      "ordered": "הוזמן",
+      "partial": "אספקה חלקית",
+      "fulfilled": "הושלם"
+    },
+    "item": "SKU #{{sku}}: {{qty}} יחידות",
+    "noItems": "אין פריטים"
+  },
+  "sku": {
+    "title": "סוגי SKU",
+    "newPlaceholder": "שם SKU חדש",
+    "noPermission": "אין לך הרשאה ליצור או לערוך סוגי SKU.",
+    "noTypes": "אין סוגים",
+    "uploadLabel": "תמונה",
+    "barcode": "ברקוד",
+    "barcodePlaceholder": "הכנס ברקוד (EAN-13, UPC-A, או EAN-8)",
+    "barcodeDigits": "ספרות",
+    "buttons": {
+      "create": "צור",
+      "save": "שמור",
+      "cancel": "בטל",
+      "edit": "ערוך",
+      "delete": "מחק"
+    },
+    "deleteConfirm": "למחוק את סוג ה-SKU?",
+    "errors": {
+      "create": "נכשל ליצור סוג SKU",
+      "duplicateName": "שם SKU כבר קיים"
+    }
+  },
+  "files": {
+    "title": "קבצים",
+    "loadFailed": "לא ניתן לטעון קבצים",
+    "uploadFailed": "העלאה נכשלה",
+    "deleteFailed": "מחיקה נכשלה",
+    "noPermission": "אין לך הרשאה להעלות קבצים.",
+    "upload": "העלה",
+    "download": "הורדה",
+    "delete": "מחק",
+    "deleting": "מוחק...",
+    "empty": "לא הועלו קבצים עדיין."
+  },
+  "stores": {
+    "title": "חנויות",
+    "regionLabel": "אזור {{value}}",
+    "allRegions": "כל האזורים",
+    "create": {
+      "name": "שם חנות",
+      "address": "כתובת",
+      "contactName": "איש קשר",
+      "contactPhone": "טלפון איש קשר",
+      "type": "סוג חנות",
+      "stands": "עמדות",
+      "region": "אזור",
+      "button": "יצירה"
+    },
+    "types": {
+      "flagship": "דגל",
+      "popup": "פופ-אפ",
+      "kiosk": "קיוסק"
+    },
+    "noPermission": "אין לך הרשאה ליצור חנויות.",
+    "listEmpty": "אין חנויות זמינות.",
+    "inventoryLog": "יומן מלאי",
+    "loading": "טוען...",
+    "details": {
+      "contact": "איש קשר: {{name}} · {{phone}}",
+      "regionType": "אזור #{{region}} · {{type}} · {{stands}} עמדות",
+      "noAddress": "לא נמסרה כתובת"
+    },
+    "logForm": {
+      "sku": "מזהה SKU",
+      "supplied": "כמות שסופקה",
+      "remaining": "כמות שנותרה",
+      "button": "רישום אספקה",
+      "viewOnly": "ניתן לצפות ביומן אך לא להוסיף רשומות.",
+      "noHistory": "אין היסטוריה",
+      "selectStore": "בחר חנות להצגת היומן.",
+      "selectSku": "בחר SKU"
+    },
+    "table": {
+      "sku": "SKU",
+      "supplied": "כמות שסופקה",
+      "remaining": "כמות שנותרה",
+      "recorded": "נרשם"
+    },
+    "errors": {
+      "load": "נכשלה טעינת החנויות",
+      "create": "יצירת החנות נכשלה",
+      "loadLog": "לא ניתן לטעון את יומן המלאי",
+      "logSave": "שמירת רשומת המלאי נכשלה",
+      "duplicateName": "שם חנות זה כבר קיים במערכת"
+    },
+    "delete": {
+      "title": "למחוק חנות?",
+      "message": "הפעולה תמחק גם את היסטוריית המלאי של החנות הזו. אין דרך לבטל.",
+      "short": "מחק",
+      "confirm": "מחק חנות"
+    },
+    "map": {
+      "title": "מפת חנויות",
+      "withStock": "הצג רק חנויות עם מלאי פעיל",
+      "filterSku": "סינון לפי SKU (רשות)",
+      "loading": "טוען נתוני מפה...",
+      "error": "טעינת נתוני המפה נכשלה",
+      "fallback": "המפה לא נטענה. מוצגת רשימת גיבוי.",
+      "noResults": "אין חנויות שעומדות במסננים",
+      "badgeActive": "מלאי פעיל",
+      "badgeEmpty": "אין מלאי",
+      "units": "יחידות",
+      "popupActive": "SKU פעילים",
+      "popupUnits": "יחידות זמינות",
+      "popupUpdated": "עודכן",
+      "viewButton": "צפה"
+    }
+  },
+  "notifications": {
+    "title": "התראות",
+    "refresh": "רענון",
+    "loadFailed": "לא ניתן לטעון התראות",
+    "assignPlaceholder": "שייך אל...",
+    "titlePlaceholder": "כותרת",
+    "messagePlaceholder": "הודעה",
+    "dueDate": "תאריך יעד",
+    "button": "יצירה",
+    "saving": "שומר...",
+    "empty": "אין התראות עדיין.",
+    "status": {
+      "open": "פתוחה",
+      "done": "הושלמה"
+    },
+    "assignedTo": "שויך אל {{name}} ({{role}})",
+    "markDone": "סמן כהושלם",
+    "reopen": "פתח מחדש",
+    "chooseAssignee": "בחר עובד וכתוב כותרת",
+    "createFailed": "לא ניתן ליצור התראה",
+    "updateFailed": "לא ניתן לעדכן התראה",
+    "errors": {
+      "broadcast": "שליחת ההתראה המהירה נכשלה"
+    },
+    "shortcuts": {
+      "title": "התראות מהירות",
+      "sent": "ההתראה נשלחה ל{{count}} אנשי צוות",
+      "items": {
+        "lowStock": {
+          "label": "מלאי נמוך",
+          "title": "אזהרת מלאי נמוך",
+          "message": "המלאי נמוך. אנא בדקו משלוחים ועדכנו את המערכת עוד היום."
+        },
+        "visit": {
+          "label": "ביקור בחנות",
+          "title": "תזכורת לביקור בחנות",
+          "message": "מתוכנן ביקור בחנות מחר. אשרו הגעה ושלחו סיכום לאחר הביקור."
+        },
+        "delivery": {
+          "label": "בדיקת משלוח",
+          "title": "אימות אספקה",
+          "message": "נא לוודא שהמשלוח האחרון הגיע תקין ולדווח על חריגות."
+        }
+      }
+    }
+  },
+  "users": {
+    "title": "ניהול משתמשים",
+    "managerNotice": "מנהלים רואים את הצוות באזור שלהם ויכולים להזמין עובדים חדשים. עריכת פרופילים נשארת לאדמין בלבד.",
+    "managerNeedsRegion": "נדרש שיוך אזור לפני הזמנת עובדים. פנה לאדמין.",
+    "create": {
+      "name": "שם מלא",
+      "email": "אימייל",
+      "password": "סיסמה",
+      "role": "תפקיד",
+      "region": "אזור",
+      "button": "צור משתמש"
+    },
+    "table": {
+      "name": "שם",
+      "email": "אימייל",
+      "role": "תפקיד",
+      "region": "אזור",
+      "password": "סיסמה חדשה",
+      "actions": "פעולות"
+    },
+    "status": {
+      "noChanges": "אין שינויים לשמירה",
+      "updated": "המשתמש עודכן",
+      "created": "משתמש נוצר",
+      "deleted": "המשתמש נמחק"
+    },
+    "noUsers": "אין משתמשים",
+    "noActions": "ללא פעולות",
+    "deleteConfirm": "למחוק משתמש זה?",
+    "errors": {
+      "load": "נכשלה טעינת המשתמשים",
+      "create": "הזמנת המשתמש נכשלה",
+      "update": "שמירת המשתמש נכשלה",
+      "delete": "מחיקת המשתמש נכשלה",
+      "emailExists": "אימייל זה כבר קיים במערכת",
+      "duplicateName": "שם משתמש זה כבר קיים במערכת"
+    }
+  },
+  "dashboard": {
+    "loading": "טוען דשבורד…",
+    "errors": {
+      "load": "נכשלה טעינת הדשבורד",
+      "generic": "שגיאה: {{error}}"
+    },
+    "cards": {
+      "stores": {
+        "activeTitle": "חנויות פעילות",
+        "subtitle": "סך כל החנויות במערכת"
+      },
+      "skus": {
+        "title": "סוגי SKU במחסן"
+      },
+      "notifications": {
+        "title": "התראות",
+        "openLabel": "פתוחות",
+        "doneLabel": "נסגרו",
+        "legendOpen": "פתוחות",
+        "legendDone": "סגורות"
+      }
+    },
+    "charts": {
+      "byDay": {
+        "title": "הזמנות לפי יום",
+        "subtitle": "7 הימים האחרונים",
+        "empty": "אין עדיין נתוני הזמנות לתצוגה."
+      },
+      "status": {
+        "title": "סטטוס הזמנות",
+        "subtitle": "התפלגות לפי מצב",
+        "empty": "אין הזמנות עדיין."
+      }
+    }
+  },
+  "settings": {
+    "title": "הגדרות",
+    "language": "שפה",
+    "theme": "מראה",
+    "darkMode": "מצב כהה",
+    "lightMode": "מצב בהיר"
+  },
+  "about": {
+    "appName": "מערכת ניהול מחסן אוניברסלית",
+    "subtitle": "פלטפורמת ניהול מלאי",
+    "whatIs": "מה זו המערכת הזו?",
+    "whatIsContent": "מערכת ניהול מלאי מתקדמת ורב-תחומית למנהלי חנויות ומחסנים, המספקת בקרה מלאה על הנתונים, הרשאות מסוגי משתמשים שונים, וניהול מלאי בזמן אמת.",
+    "features": "יכולויות",
+    "featuresList": [
+      {
+        "title": "ניהול רב-משתמשי",
+        "description": "סביבה מודרנית לארגונים בעלי מספר חנויות ומחסנים"
+      },
+      {
+        "title": "בקרת גישה מבוססת תפקידים",
+        "description": "הרשאות מדויקות לתפקידי Admin, Manager, Worker ו-Viewer"
+      },
+      {
+        "title": "יומן ביקורת מעקב שינויים",
+        "description": "רישום מלא של כל השינויים במערכת עם שעות ושמות משתמשים"
+      },
+      {
+        "title": "ניהול חיובים",
+        "description": "מעקב שימוש, אכיפת מכסה וניהול מנויים"
+      },
+      {
+        "title": "מידע גיאוגרפי",
+        "description": "מפה של חנויות עם שיוך למיקום גיאוגרפי"
+      },
+      {
+        "title": "ניהול קבצים",
+        "description": "העלאה וניהול קבצים בתוך המערכת"
+      },
+      {
+        "title": "התראות בזמן אמת",
+        "description": "התראות מיידיות והקצאת משימות לצוות"
+      },
+      {
+        "title": "אכיפת מכסה שימוש",
+        "description": "בקרה על הקצאת משאבים לכל ארגון"
+      }
+    ],
+    "technology": "הטכנולוגיה מאחורי",
+    "techDetails": "בנויה עם Node.js ו-Express בשרת, React עם Vite בלקוח, ו-PostgreSQL לשמירת מידע. תומכת בעברית וכוללת טיפול בהצפנה ואבטחה.",
+    "version": "מידע גרסה",
+    "versionLabel": "גרסה",
+    "releaseDate": "תאריך שחרור",
+    "status": "סטטוס",
+    "productionReady": "מוכן לייצור",
+    "contact": "יצירת קשר",
+    "contactContent": "לשאלות, דיווח תקלות או הצעות חדשות, אנא צרו קשר עם צוות הפיתוח."
+  },
+  "barcode": {
+    "title": "סורק ברקוד",
+    "enterBarcode": "הכנס ברקוד",
+    "barcodePlaceholder": "סרוק או הקלד ברקוד...",
+    "search": "חפש",
+    "manualMode": "הכנסה ידנית",
+    "cameraMode": "סריקה עם מצלמה",
+    "startCamera": "הפעל מצלמה",
+    "cameraDesc": "כוונן את המצלמה לברקוד כדי לסרוק",
+    "manualEntry": "השתמש בשדה הקלט להלן להכנסת ספרות ברקוד",
+    "manualInputWhileCamera": "או הכנס ידנית בזמן שהמצלמה פעילה",
+    "searchError": "שגיאה בחיפוש ברקוד",
+    "invalidBarcode": "ברקוד לא תקין",
+    "notFound": "SKU לא נמצא",
+    "found": "נמצא SKU!",
+    "noSkuForBarcode": "אין SKU עם הברקוד הזה. צור סוג SKU חדש והקצה לו את הברקוד.",
+    "createNewSku": "אתה יכול ליצור סוג SKU חדש עם הברקוד הזה בסעיף סוגי SKU.",
+    "scanAnother": "סרוק עוד אחד",
+    "barcode": "ברקוד",
+    "formats": "פורמטים תומכים",
+    "ean13Desc": "ברקוד בן 13 ספרות (הנפוץ ביותר בקמעונות)",
+    "upcaDesc": "ברקוד בן 12 ספרות (משמש בצפון אמריקה)",
+    "ean8Desc": "ברקוד בן 8 ספרות (פורמט קצר)",
+    "note": "הערה",
+    "cameraNote": "פענוח ברקוד אמיתי דורש ספרייה לסריקה. כרגע אתה יכול להכניס ברקודים ידנית. לסריקה עם מצלמה, ספריית QuaggaJS או jsQR תתכנס בשלב הבא."
+  }
+}

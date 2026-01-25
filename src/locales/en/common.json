@@ -1,0 +1,407 @@
+{
+  "common": {
+    "appName": "Inventory Management System",
+    "login": "Login",
+    "logout": "Logout",
+    "invite": "Invite",
+    "loading": "Loading...",
+    "refresh": "Refresh",
+    "noData": "No data yet.",
+    "region": "Region",
+    "unassigned": "Unassigned",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "view": "View",
+    "actions": "Actions",
+    "adminOnly": "Admin only",
+    "accessDeniedAdminManager": "Access denied — admins or managers only.",
+    "accessDeniedLogin": "Login required.",
+    "confirmDelete": "Delete this item?"
+  },
+  "roles": {
+    "admin": "Admin",
+    "manager": "Manager",
+    "worker": "Worker"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "inventory": "Inventory",
+    "orders": "Orders",
+    "sku": "SKU Types",
+    "files": "Files",
+    "stores": "Stores",
+    "notifications": "Notifications",
+    "users": "Users",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginFailed": "Login failed",
+    "button": "Login",
+    "registerTitle": "Register",
+    "name": "Name",
+    "registerButton": "Register",
+    "registerSuccess": "Registered",
+    "registerError": "Error"
+  },
+  "inventory": {
+    "title": "Warehouse inventory",
+    "skuName": "SKU",
+    "category": "Category",
+    "cartonsLabel": "Cartons",
+    "unitsPerCarton": "Units/carton",
+    "totalUnitsLabel": "Total units",
+    "actions": "Actions",
+    "loading": "Loading inventory...",
+    "auth": "Login as admin or manager to view warehouse inventory.",
+    "loadFailed": "Failed to load inventory",
+    "empty": "No inventory data",
+    "categoryFallback": "Uncategorized",
+    "cartons": "Cartons: {{cartons}} • Units/carton: {{units}}",
+    "updated": "Updated: {{value}}",
+    "totalUnits": "Total units: {{value}}",
+    "request": "Request reorder",
+    "requestQtyPlaceholder": "Required quantity",
+    "requestDatePlaceholder": "Target date",
+    "requestCancel": "Cancel",
+    "requestSend": "Send",
+    "requestMissingQty": "Please enter a quantity",
+    "requestSuccess": "Request sent to ordering team",
+    "requestUnauthorized": "You do not have permission to submit this request",
+    "requestFailed": "Failed to submit request"
+  },
+  "orders": {
+    "title": "Orders",
+    "loadFailed": "Failed to load orders",
+    "noPermissionView": "You are not allowed to view orders",
+    "noPermissionUpdate": "You are not allowed to update orders",
+    "empty": "No orders yet",
+    "orderLabel": "Order #{{id}}",
+    "due": "Due: {{date}}",
+    "noDue": "N/A",
+    "status": {
+      "pending": "Pending",
+      "ordered": "Ordered",
+      "partial": "Partial",
+      "fulfilled": "Fulfilled"
+    },
+    "item": "SKU #{{sku}}: {{qty}} units",
+    "noItems": "No items"
+  },
+  "sku": {
+    "title": "SKU Types",
+    "newPlaceholder": "New SKU name",
+    "noPermission": "You don't have permission to create or edit SKU types.",
+    "noTypes": "No types yet",
+    "uploadLabel": "Image",
+    "barcode": "Barcode",
+    "barcodePlaceholder": "Enter barcode (EAN-13, UPC-A, or EAN-8)",
+    "barcodeDigits": "digits",
+    "buttons": {
+      "create": "Create",
+      "save": "Save",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "deleteConfirm": "Delete this SKU type?",
+    "errors": {
+      "create": "Failed to create SKU type",
+      "duplicateName": "SKU name already exists"
+    }
+  },
+  "files": {
+    "title": "Files",
+    "loadFailed": "Unable to load files",
+    "uploadFailed": "Upload failed",
+    "deleteFailed": "Delete failed",
+    "noPermission": "You don't have permission to upload files.",
+    "upload": "Upload",
+    "download": "Download",
+    "delete": "Delete",
+    "deleting": "Deleting...",
+    "empty": "No files uploaded yet."
+  },
+  "stores": {
+    "title": "Stores",
+    "regionLabel": "Region {{value}}",
+    "allRegions": "All regions",
+    "create": {
+      "name": "Store name",
+      "address": "Address",
+      "contactName": "Contact name",
+      "contactPhone": "Contact phone",
+      "type": "Store type",
+      "stands": "Stands",
+      "region": "Region",
+      "button": "Create"
+    },
+    "types": {
+      "flagship": "Flagship",
+      "popup": "Pop-up",
+      "kiosk": "Kiosk"
+    },
+    "noPermission": "You don't have permission to create stores.",
+    "listEmpty": "No stores available yet.",
+    "inventoryLog": "Inventory log",
+    "loading": "Loading...",
+    "details": {
+      "contact": "Contact: {{name}} · {{phone}}",
+      "regionType": "Region #{{region}} · {{type}} · {{stands}} stands",
+      "noAddress": "No address provided"
+    },
+    "logForm": {
+      "sku": "SKU id",
+      "supplied": "Supplied qty",
+      "remaining": "Remaining qty",
+      "button": "Log delivery",
+      "viewOnly": "You can view this log but cannot add entries.",
+      "noHistory": "No history yet",
+      "selectStore": "Select a store to view its log.",
+      "selectSku": "Select a SKU"
+    },
+    "table": {
+      "sku": "SKU",
+      "supplied": "Supplied",
+      "remaining": "Remaining",
+      "recorded": "Recorded"
+    },
+    "errors": {
+      "load": "Failed to load stores",
+      "create": "Unable to create store",
+      "loadLog": "Unable to load inventory log",
+      "logSave": "Unable to save log entry",
+      "duplicateName": "This store name already exists"
+    },
+    "delete": {
+      "title": "Delete this store?",
+      "message": "This will also delete the full inventory history for this store. This action cannot be undone.",
+      "short": "Delete",
+      "confirm": "Delete store"
+    },
+    "map": {
+      "title": "Store map",
+      "withStock": "Show only stores with active stock",
+      "filterSku": "Filter by SKU (optional)",
+      "loading": "Loading map data...",
+      "error": "Unable to load store map",
+      "fallback": "Map unavailable, showing fallback list.",
+      "noResults": "No stores match the current filters",
+      "badgeActive": "Active stock",
+      "badgeEmpty": "No stock",
+      "units": "units",
+      "popupActive": "Active SKUs",
+      "popupUnits": "Units available",
+      "popupUpdated": "Updated",
+      "viewButton": "View"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "refresh": "Refresh",
+    "loadFailed": "Unable to load notifications",
+    "assignPlaceholder": "Assign to...",
+    "titlePlaceholder": "Title",
+    "messagePlaceholder": "Message",
+    "dueDate": "Due date",
+    "button": "Create",
+    "saving": "Saving...",
+    "empty": "No notifications yet.",
+    "status": {
+      "open": "Open",
+      "done": "Done"
+    },
+    "assignedTo": "Assigned to {{name}} ({{role}})",
+    "markDone": "Mark done",
+    "reopen": "Reopen",
+    "chooseAssignee": "Choose a teammate and title",
+    "createFailed": "Unable to create notification",
+    "updateFailed": "Unable to update notification",
+    "errors": {
+      "broadcast": "Unable to send quick alert"
+    },
+    "shortcuts": {
+      "title": "Quick alerts",
+      "sent": "Alert sent to {{count}} teammates",
+      "items": {
+        "lowStock": {
+          "label": "Low stock",
+          "title": "Low stock warning",
+          "message": "Inventory is low. Please review shipments and update the system today."
+        },
+        "visit": {
+          "label": "Store visit",
+          "title": "Store visit reminder",
+          "message": "Store visit scheduled for tomorrow. Confirm presence and send summary afterward."
+        },
+        "delivery": {
+          "label": "Delivery check",
+          "title": "Delivery verification",
+          "message": "Confirm that the latest delivery arrived in good condition and report issues."
+        }
+      }
+    }
+  },
+  "users": {
+    "title": "User Management",
+    "managerNotice": "Managers can view teammates in their region and invite new workers. Profile edits remain admin-only.",
+    "managerNeedsRegion": "You need a region assignment before inviting coworkers. Please reach out to an admin.",
+    "create": {
+      "name": "Full name",
+      "email": "Email",
+      "password": "Temp password",
+      "role": "Role",
+      "region": "Region",
+      "button": "Invite"
+    },
+    "table": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "region": "Region",
+      "password": "New password",
+      "actions": "Actions"
+    },
+    "status": {
+      "noChanges": "No changes to save",
+      "updated": "User updated",
+      "created": "User created",
+      "deleted": "User deleted"
+    },
+    "noUsers": "No users yet.",
+    "noActions": "No actions",
+    "deleteConfirm": "Delete this user?",
+    "errors": {
+      "load": "Failed to load users",
+      "create": "Failed to create user",
+      "update": "Failed to update user",
+      "delete": "Failed to delete user",
+      "emailExists": "This email is already in use",
+      "duplicateName": "This username already exists"
+    }
+  },
+  "dashboard": {
+    "loading": "Loading dashboard…",
+    "errors": {
+      "load": "Failed to load dashboard",
+      "generic": "Error: {{error}}"
+    },
+    "cards": {
+      "stores": {
+        "activeTitle": "Active stores",
+        "subtitle": "Total stores in the system"
+      },
+      "skus": {
+        "title": "SKU types in warehouse"
+      },
+      "notifications": {
+        "title": "Notifications",
+        "openLabel": "Open",
+        "doneLabel": "Closed",
+        "legendOpen": "Open",
+        "legendDone": "Closed"
+      }
+    },
+    "charts": {
+      "byDay": {
+        "title": "Orders by day",
+        "subtitle": "Last 7 days",
+        "empty": "No order data to display yet."
+      },
+      "status": {
+        "title": "Order status",
+        "subtitle": "Breakdown by state",
+        "empty": "No orders yet."
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Appearance",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "about": {
+    "appName": "Universal Warehouse Management System",
+    "subtitle": "Inventory Management Platform",
+    "whatIs": "What is This System?",
+    "whatIsContent": "A comprehensive multi-tenant warehouse management system designed for organizations managing multiple stores, warehouses, and supply chains. Built with enterprise-grade security, real-time synchronization, and role-based access control.",
+    "features": "Features",
+    "featuresList": [
+      {
+        "title": "Multi-Tenant Architecture",
+        "description": "Isolated data environments for different organizations with complete separation of concerns"
+      },
+      {
+        "title": "Role-Based Access Control",
+        "description": "Fine-grained permissions for Admin, Manager, Worker, and Viewer roles"
+      },
+      {
+        "title": "Comprehensive Audit Logging",
+        "description": "Complete tracking of all system changes with timestamps and user attribution"
+      },
+      {
+        "title": "Billing Management",
+        "description": "Usage tracking, quota enforcement, and subscription management"
+      },
+      {
+        "title": "Geographic Information",
+        "description": "Store location mapping with GIS integration capabilities"
+      },
+      {
+        "title": "Document Management",
+        "description": "File upload, management, and organization within the system"
+      },
+      {
+        "title": "Real-Time Notifications",
+        "description": "Instant alerts and task assignments for team coordination"
+      },
+      {
+        "title": "Quota & Usage Enforcement",
+        "description": "Monitor and control system resource allocation per tenant"
+      }
+    ],
+    "technology": "Technology Stack",
+    "techDetails": "Built with Node.js and Express on the backend, React with Vite on the frontend, and PostgreSQL for data persistence. Features real-time capabilities and comprehensive API design.",
+    "version": "Version Information",
+    "versionLabel": "Version",
+    "releaseDate": "Release Date",
+    "status": "Status",
+    "productionReady": "Production Ready",
+    "contact": "Contact & Support",
+    "contactContent": "For support, feature requests, or bug reports, please reach out to our development team."
+  },
+  "barcode": {
+    "title": "Barcode Scanner",
+    "enterBarcode": "Enter Barcode",
+    "barcodePlaceholder": "Scan or type barcode...",
+    "search": "Search",
+    "manualMode": "Manual Entry",
+    "cameraMode": "Camera Scan",
+    "startCamera": "Start Camera",
+    "cameraDesc": "Point your camera at a barcode to scan",
+    "manualEntry": "Use the input field below to enter barcode digits",
+    "manualInputWhileCamera": "Or enter manually while camera is active",
+    "searchError": "Error searching for barcode",
+    "invalidBarcode": "Invalid Barcode",
+    "notFound": "SKU Not Found",
+    "found": "SKU Found!",
+    "noSkuForBarcode": "No SKU exists with this barcode. Create a new SKU type and assign this barcode to it.",
+    "createNewSku": "You can create a new SKU type with this barcode in the SKU Types section.",
+    "scanAnother": "Scan Another",
+    "barcode": "Barcode",
+    "formats": "Supported Barcode Formats",
+    "ean13Desc": "13-digit barcode (most common for retail)",
+    "upcaDesc": "12-digit barcode (used in North America)",
+    "ean8Desc": "8-digit barcode (short format)",
+    "note": "Note",
+    "cameraNote": "Real barcode decoding requires a camera scanning library. Currently you can manually enter barcodes. For camera scanning, QuaggaJS or jsQR library will be integrated in the next phase."
+  }
+}

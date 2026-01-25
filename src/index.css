@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { 
+	height: 100%; 
+	width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+/* Dark mode as primary (default) */
+html {
+	@apply bg-base-bg text-base-textMain;
+}
+
+body {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	@apply bg-base-bg text-base-textMain;
+}
+
+/* Focus rings with brand primary */
+@layer components {
+	:focus-visible {
+		@apply outline outline-2 outline-offset-2 outline-brand-primary;
+	}
+
+	a:focus-visible,
+	button:focus-visible,
+	input:focus-visible,
+	textarea:focus-visible,
+	select:focus-visible {
+		@apply outline outline-2 outline-offset-2 outline-brand-primary;
+	}
+}
+
+.app-shell {
+	min-height: 100vh;
+	padding-bottom: 24px;
+}
+
+/* Utility classes - Dark mode as default */
+.card-elevated {
+	@apply bg-base-surface rounded-3xl border border-gray-800 shadow-brand-soft backdrop-blur-sm;
+}
+
+.card-soft {
+	@apply bg-base-surface rounded-xl border border-gray-800 shadow-brand-subtle;
+}
+
+.pill-muted {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	padding: 0.25rem 0.6rem;
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	@apply bg-gray-800 text-base-textSoft;
+}
+
+.pill-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	padding: 0.25rem 0.6rem;
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 500;
+	@apply bg-gray-800 text-brand-primary border border-gray-700;
+}
+
